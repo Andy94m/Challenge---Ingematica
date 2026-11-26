@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andrés Montes - CV</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+  }
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+  }
+  .header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 40px;
+    text-align: center;
+  }
+  .header .profile-pic {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    margin-bottom: 15px;
+  }
+  .header h1 { font-size: 2.2em; margin-bottom: 5px; }
+  .header .title { font-size: 1.1em; opacity: 0.9; margin-bottom: 8px; }
+  .header .contact-info { margin-top: 15px; font-size: 0.95em; }
+  .header .contact-info span { display: inline-block; margin: 0 10px; }
+  .header .links { margin-top: 10px; font-size: 0.9em; }
+  .header .links a { color: #a8d8ea; text-decoration: none; margin: 0 8px; }
+  .header .links a:hover { text-decoration: underline; }
+  .section { padding: 30px 40px; border-bottom: 1px solid #eee; }
+  .section:last-of-type { border-bottom: none; }
+  .section h2 {
+    font-size: 1.4em;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #2c3e50;
+  }
+  .entry { margin-bottom: 20px; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry h3 { font-size: 1.1em; color: #2c3e50; }
+  .entry .sub { font-size: 0.9em; color: #7f8c8d; margin-bottom: 5px; }
+  .entry p { font-size: 0.95em; }
+  .entry ul { margin: 5px 0 0 20px; font-size: 0.95em; }
+  .entry ul li { margin-bottom: 3px; }
+  .skills-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .skills-list li {
+    background: #ecf0f1;
+    color: #2c3e50;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  .lang-list { list-style: none; }
+  .lang-list li { margin-bottom: 5px; font-size: 0.95em; }
+  .lang-list li strong { display: inline-block; width: 120px; }
+  .contact-form label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 0.95em; }
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95em;
+  }
+  .contact-form textarea { resize: vertical; min-height: 120px; }
+  .contact-form button {
+    background: #2c3e50;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .contact-form button:hover { background: #34495e; }
+  @media (max-width: 768px) {
+    body { padding: 10px; }
+    .header { padding: 25px 20px; }
+    .header h1 { font-size: 1.6em; }
+    .header .contact-info span { display: block; margin: 3px 0; }
+    .header .profile-pic { width: 100px; height: 100px; }
+    .header .links a { display: inline-block; margin: 2px 4px; }
+    .section { padding: 20px; }
+    .skills-list { gap: 6px; }
+    .skills-list li { padding: 4px 10px; font-size: 0.85em; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <img class="profile-pic" src="https://i.imgur.com/NkOyI9V.jpg" alt="Foto de perfil">
+    <h1>Andrés Montes</h1>
+    <p class="title">Analista Desarrollador Trainee</p>
+    <div class="contact-info">
+      <span>m.andresmontes@gmail.com</span>
+      <span>+54 11 3075-5030</span>
+      <span>Buenos Aires, Argentina</span>
+    </div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/andres-montes-32602019a/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Andy94m?tab=repositories" target="_blank">GitHub</a>
+      <a href="https://andy94m.github.io/Portfolio/" target="_blank">Portfolio</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Perfil Profesional</h2>
+    <p>Analista y desarrollador .NET trainee orientado a desarrollo web. Formación en C# .NET, MVC, API REST, Entity Framework y SQL Server, con proyectos full-stack (frontend React + TypeScript). Experiencia profesional en soporte de aplicaciones y ciberseguridad, con habilidades en debugging, automatización con PowerShell y despliegues con Docker/SCCM. Busco una posición Trainee donde aplicar mis conocimientos adquiridos.</p>
+  </div>
+
+  <div class="section">
+    <h2>Experiencia Laboral</h2>
+
+    <div class="entry">
+      <h3>Analista IT</h3>
+      <div class="sub">Megatech — Sep 2024 - May 2026 · Buenos Aires</div>
+      <ul>
+        <li>Soporte de aplicaciones internas, consultas SQL y gestión de requerimientos.</li>
+        <li>Verificación de logs, documentación técnica y coordinación con proveedores.</li>
+        <li>Participación en proyectos de ciberseguridad: parametrización de AV y Microsoft Defender for Endpoint; configuración de GPOs y administración en AD on-premise y Azure Entra ID.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <h3>Soporte L3</h3>
+      <div class="sub">Novatium — Jul 2023 - Sep 2024 · Buenos Aires</div>
+      <ul>
+        <li>Gestión de inventario y +500 endpoints; creación de imágenes y task sequences; despliegues con SCCM.</li>
+        <li>Migración de antivirus corporativo y administración de Active Directory y GPOs.</li>
+        <li>Automatización con PowerShell para inventario y reportes.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <h3>Analista de Aplicaciones</h3>
+      <div class="sub">Levicom — Mar 2023 - Jul 2023 · Buenos Aires</div>
+      <ul>
+        <li>Seguimiento de tráfico en FTP/SFTP y consultas T-SQL para verificación de pagos.</li>
+        <li>Implementación de servicio de pagos en clientes y mantenimiento en Windows Server.</li>
+        <li>Creación de .bat y Task Scheduler.</li>
+        <li>Elaboración de informes estratégicos.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <h3>Help Desk L2</h3>
+      <div class="sub">Novatium — Oct 2022 - Mar 2023 · Buenos Aires</div>
+      <ul>
+        <li>Soporte a usuarios, resolución de incidencias de software/hardware y asistencia en migraciones.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Educación</h2>
+    <div class="entry">
+      <h3>Licenciatura en Informática</h3>
+      <div class="sub">UNAHUR (Universidad Nacional de Hurlingham) — Jul 2025 - En curso · Buenos Aires</div>
+    </div>
+    <div class="entry">
+      <h3>Tecnicatura Universitaria en Programación</h3>
+      <div class="sub">UTN (Universidad Tecnológica Nacional) — Mar 2021 - Dic 2023 · Buenos Aires</div>
+    </div>
+    <div class="entry">
+      <h3>Cursos Complementarios</h3>
+      <div class="sub">Buenos Aires</div>
+      <p>Ciberseguridad (Educación IT) | Testing QA (Talento Tech) | Backend Java (Codo a Codo)</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Stack Tecnológico</h2>
+    <ul class="skills-list">
+      <li>C#</li>
+      <li>ASP.NET MVC</li>
+      <li>API REST</li>
+      <li>Minimal APIs</li>
+      <li>Entity Framework</li>
+      <li>ADO.NET</li>
+      <li>LINQ</li>
+      <li>React + TypeScript</li>
+      <li>Blazor Server</li>
+      <li>Razor Pages</li>
+      <li>SQL Server</li>
+      <li>ElasticSearch</li>
+      <li>Semantic Kernel</li>
+      <li>Ollama / LLM</li>
+      <li>Docker</li>
+      <li>PowerShell</li>
+      <li>SCCM</li>
+      <li>Postman</li>
+      <li>Git / GitHub</li>
+      <li>Jira</li>
+      <li>Scrum / Kanban</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Idiomas</h2>
+    <ul class="lang-list">
+      <li><strong>Inglés:</strong> B1+</li>
+    </ul>
+  </div>
+
+  <div class="section contact-form">
+    <h2>Contacto</h2>
+    <form action="https://formspree.io/f/mjgqgbqp" method="post">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar consulta</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>

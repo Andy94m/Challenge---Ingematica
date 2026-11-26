@@ -1,0 +1,31 @@
+# ===== Material recibido / entregado (no se versiona) =====
+*.rar
+*.zip
+*.pdf
+*.docx
+*.xlsx
+Andres Montes - Ingematica/
+
+# Copia suelta de index.html fuera del proyecto web (duplicado)
+WebAppCV-AndresMontes/WebApp-CV/index.html
+
+# ===== Visual Studio =====
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userprefs
+*.cache
+
+# Instrucciones de Copilot generadas por VS
+**/.github/copilot-instructions.md
+
+# ===== NuGet =====
+packages/
+*.nupkg
+
+# ===== Sistema =====
+Thumbs.db
+Desktop.ini
+.DS_Store
